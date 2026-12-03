@@ -1073,3 +1073,101 @@ p { margin: 0 0 1em; }
 .barra__logo, .encabezado__logo { filter: none; }
 .paso__num { box-shadow: none; }
 .flujo-caja__final { border-radius: 8px; }
+
+/* ============================================================
+   PIE DE PÁGINA COMPLETO (versión en español)
+   ============================================================ */
+.pie--completo { padding: 4.5rem 0 0; text-align: left; }
+.pie__grid {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1.15fr 1.35fr;
+  gap: 3rem;
+  padding-bottom: 3.2rem;
+}
+.pie__marca img { width: 72px; margin-bottom: 1.2rem; }
+.pie__marca p { margin: 0; color: var(--gris-texto); font-size: .92rem; max-width: 34ch; }
+.pie--completo h4 {
+  margin: 0 0 1.2rem;
+  color: var(--amarillo);
+  font-size: .76rem;
+  font-weight: 800;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+}
+.pie__lista { list-style: none; margin: 0; padding: 0; display: grid; gap: .7rem; }
+.pie__lista li, .pie__lista a { color: var(--gris-texto); font-size: .92rem; }
+.pie__lista a { transition: color .2s; }
+.pie__lista a:hover { color: var(--amarillo); }
+.pie__contacto li { display: flex; gap: .7rem; align-items: flex-start; }
+.pie__contacto svg { flex: none; width: 16px; height: 16px; margin-top: .25rem; color: var(--amarillo); }
+.pie__redes { display: flex; gap: .6rem; margin-top: 1.5rem; }
+.pie__redes a {
+  width: 38px; height: 38px;
+  display: grid; place-items: center;
+  border: 1px solid var(--gris);
+  border-radius: 8px;
+  color: var(--gris-texto);
+  transition: color .2s, border-color .2s;
+}
+.pie__redes a:hover { color: var(--amarillo); border-color: var(--amarillo); }
+.pie__redes svg { width: 17px; height: 17px; }
+.pie__base {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .8rem 2rem;
+  padding: 1.5rem 0;
+  border-top: 1px solid var(--gris);
+  color: var(--gris-texto);
+  font-size: .84rem;
+}
+.pie__base p { margin: 0; }
+.pie__base a { color: var(--gris-texto); transition: color .2s; }
+.pie__base a:hover { color: var(--amarillo); }
+
+@media (max-width: 980px) {
+  .pie__grid { grid-template-columns: 1fr 1fr; gap: 2.5rem; }
+}
+@media (max-width: 600px) {
+  .pie--completo { padding: 3.5rem 0 5rem; }
+  .pie__grid { grid-template-columns: 1fr; gap: 2.2rem; }
+  .pie__base { flex-direction: column; text-align: center; }
+}
+
+/* ============================================================
+   MINIMALISTA TOTAL: sin brillos, resplandores, partículas,
+   patrones ni animaciones decorativas.
+   ============================================================ */
+.particulas, .bajar, .cinta, .progreso, .encabezado__halo { display: none !important; }
+
+/* Fondos lisos */
+.portada { background: var(--negro-2); }
+.portada::before, .portada::after,
+.franja::before,
+.flujo-caja::before, .imagen-muestra::before,
+.tarjeta::before, .tarjeta::after,
+.llamar-flotante::before { display: none; }
+.encabezado { background: var(--negro); }
+.barra { background: var(--negro); -webkit-backdrop-filter: none; backdrop-filter: none; }
+.liderazgo { background: var(--negro-3); }
+.experiencia { background: #0b0d14; }
+.imagen-muestra { background: var(--negro-3); }
+.stat { -webkit-backdrop-filter: none; backdrop-filter: none; }
+
+/* Sin sombras ni movimiento al pasar el mouse: solo cambia el borde o el color */
+.tarjeta:hover, .paso:hover, .stat:hover { transform: none; box-shadow: none; }
+.barra__logo:hover, .encabezado__logo:hover { transform: none; }
+.boton:hover .flecha { transform: none; }
+.llamar-flotante { box-shadow: none; }
+.llamar-flotante:hover { transform: none; background: var(--amarillo-hover); }
+
+/* Nada se anima */
+.flecha-indica, .boton-llamar__icono svg { animation: none; }
+.aparecer { opacity: 1; transform: none; transition: none; }
+
+/* Sin dibujos decorativos de fondo */
+.experiencia__dibujo { display: none; }
+@media (max-width: 980px) {
+  .flujo-caja, .imagen-muestra { width: 100%; }
+}

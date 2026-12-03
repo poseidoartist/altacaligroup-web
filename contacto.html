@@ -12,8 +12,6 @@
   <link rel="stylesheet" href="css/estilos.css">
 </head>
 <body>
-  <div class="progreso" aria-hidden="true"></div>
-
   <!-- ===== Barra de navegación: enlaces · logo · enlaces + llamar ===== -->
   <header class="barra">
     <nav class="contenedor barra__fila" aria-label="Menú principal">
@@ -63,7 +61,6 @@
   <main>
     <!-- ===== Portada corta ===== -->
     <section class="portada portada--chica">
-      <div class="particulas" aria-hidden="true"></div>
       <div class="contenedor aparecer">
         <span class="etiqueta">Trabajemos juntos</span>
         <h1>Solicite una <span class="dorado">consulta</span></h1>
@@ -167,10 +164,56 @@
   </main>
 
   <!-- ===== Pie de página ===== -->
-  <footer class="pie">
-    <div class="contenedor">
-      <img class="pie__logo" src="assets/logo-acg.png" alt="Logo de Alta Cali Group" width="110" height="110" loading="lazy">
-      <p class="pie__copy">© Copyright Alta Cali Group <span data-anio>2026</span>. Todos los derechos reservados.</p>
+  <footer class="pie pie--completo">
+    <div class="contenedor pie__grid">
+      <div class="pie__marca">
+        <img src="assets/logo-acg.png" alt="Logo de Alta Cali Group" width="72" height="72" loading="lazy">
+        <p>Contratación general, tecnología y operaciones inmobiliarias con un único punto de responsabilidad en Los Ángeles.</p>
+        <!-- Redes sociales: enlaces de ejemplo, reemplazar por los reales -->
+        <div class="pie__redes">
+          <a href="#" aria-label="Facebook (enlace de ejemplo)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 22v-8.2h2.8l.4-3.2h-3.2V8.5c0-.9.3-1.6 1.6-1.6h1.7V4.1c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.4H7.3v3.2h2.8V22z"/></svg></a>
+          <a href="#" aria-label="Instagram (enlace de ejemplo)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+          <a href="#" aria-label="LinkedIn (enlace de ejemplo)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zm6.5 0h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.2c0-1.2 0-2.8-1.7-2.8s-2 1.3-2 2.7V21h-4z"/></svg></a>
+        </div>
+      </div>
+
+      <div>
+        <h4>Navegación</h4>
+        <ul class="pie__lista">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="index.html#nosotros">Nosotros</a></li>
+          <li><a href="index.html#servicios">Servicios</a></li>
+          <li><a href="index.html#proceso">Proceso</a></li>
+          <li><a href="index.html#gobierno">Gobierno</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Servicios</h4>
+        <ul class="pie__lista">
+          <li><a href="index.html#servicios">Contratación general</a></li>
+          <li><a href="index.html#servicios">Infraestructura tecnológica</a></li>
+          <li><a href="index.html#servicios">Operaciones inmobiliarias</a></li>
+          <li><a href="index.html#servicios">Red de servicios de oficios</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Contacto</h4>
+        <ul class="pie__lista pie__contacto">
+          <li><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg><a href="tel:+13103081598">310-308-1598</a></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg><span>453 S Spring Street ST 400 PMB1047<br>Los Ángeles, CA 90013</span></li>
+          <!-- Correo y horario: datos de ejemplo, reemplazar por los reales -->
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><a href="mailto:correo@ejemplo.com">correo@ejemplo.com</a></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>Lun – Vie, 0:00 – 0:00</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="contenedor pie__base">
+      <p>© Copyright Alta Cali Group <span data-anio>2026</span>. Todos los derechos reservados.</p>
+      <p><a href="#">Política de privacidad</a> · <a href="#">Términos del servicio</a></p>
     </div>
   </footer>
 
