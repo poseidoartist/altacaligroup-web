@@ -67,6 +67,21 @@
     });
   });
 
-  // 6) Año automático en el pie de página
+  // 6) Menú de celular (botón ☰)
+  const barraNav = document.querySelector('.barra');
+  const hamburguesa = barraNav?.querySelector('.barra__hamburguesa');
+  if (barraNav && hamburguesa) {
+    const cerrar = () => { barraNav.classList.remove('abierta'); hamburguesa.setAttribute('aria-expanded', 'false'); hamburguesa.setAttribute('aria-label', 'Abrir menú'); };
+    hamburguesa.addEventListener('click', () => {
+      const abierta = barraNav.classList.toggle('abierta');
+      hamburguesa.setAttribute('aria-expanded', String(abierta));
+      hamburguesa.setAttribute('aria-label', abierta ? 'Cerrar menú' : 'Abrir menú');
+    });
+    barraNav.querySelectorAll('.menu-movil a').forEach((a) => a.addEventListener('click', cerrar));
+    addEventListener('keydown', (ev) => { if (ev.key === 'Escape') cerrar(); });
+    matchMedia('(min-width: 1101px)').addEventListener('change', (e) => { if (e.matches) cerrar(); });
+  }
+
+  // 7) Año automático en el pie de página
   document.querySelectorAll('[data-anio]').forEach((el) => { el.textContent = new Date().getFullYear(); });
 })();

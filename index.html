@@ -14,30 +14,50 @@
 <body>
   <div class="progreso" aria-hidden="true"></div>
 
-  <!-- ===== Encabezado: propuesta · logo · llamar ===== -->
-  <header class="encabezado">
-    <div class="encabezado__halo" aria-hidden="true"></div>
-    <a href="contacto.html#propuesta" class="boton boton--borde encabezado__propuesta">Solicitar una propuesta</a>
-    <a href="index.html" class="encabezado__logo logo-brillo" aria-label="Alta Cali Group — Inicio">
-      <img src="assets/logo-acg.png" alt="Logo de Alta Cali Group" width="130" height="130">
-    </a>
-    <div class="encabezado__llamar">
-      <span class="flecha-indica" aria-hidden="true">➜</span>
-      <a href="tel:+13103081598" class="boton-llamar">
-        <span class="boton-llamar__icono"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg></span>
-        <span><small>¡Llámenos ahora!</small><strong>310-308-1598</strong></span>
-      </a>
-    </div>
-    <nav aria-label="Menú principal">
-      <ul class="menu">
+  <!-- ===== Barra de navegación: enlaces · logo · enlaces + llamar ===== -->
+  <header class="barra">
+    <nav class="contenedor barra__fila" aria-label="Menú principal">
+      <button class="barra__hamburguesa" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-movil"><span></span><span></span><span></span></button>
+      <ul class="barra__enlaces barra__izq">
         <li><a href="index.html" aria-current="page">Inicio</a></li>
         <li><a href="#nosotros">Nosotros</a></li>
         <li><a href="#servicios">Servicios</a></li>
-        <li><a href="#proceso">Proceso</a></li>
-        <li><a href="#gobierno">Gobierno</a></li>
-        <li><a href="contacto.html">Contacto</a></li>
       </ul>
+      <a href="index.html" class="barra__logo logo-brillo" aria-label="Alta Cali Group — Inicio">
+        <img src="assets/logo-acg.png" alt="Logo de Alta Cali Group" width="62" height="62">
+      </a>
+      <div class="barra__der">
+        <ul class="barra__enlaces">
+          <li><a href="#proceso">Proceso</a></li>
+          <li><a href="#gobierno">Gobierno</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+        <div class="barra__llamar">
+          <span class="flecha-indica" aria-hidden="true">➜</span>
+          <a href="tel:+13103081598" class="boton-llamar">
+            <span class="boton-llamar__icono"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg></span>
+            <span><small>¡Llámenos ahora!</small><strong>310-308-1598</strong></span>
+          </a>
+        </div>
+      </div>
+      <a href="tel:+13103081598" class="barra__llamar-icono" aria-label="Llamar al 310-308-1598">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+      </a>
     </nav>
+    <div class="menu-movil" id="menu-movil">
+      <div class="contenedor">
+        <ul>
+          <li><a href="index.html" aria-current="page">Inicio</a></li>
+          <li><a href="#nosotros">Nosotros</a></li>
+          <li><a href="#servicios">Servicios</a></li>
+          <li><a href="#proceso">Proceso</a></li>
+          <li><a href="#gobierno">Gobierno</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+        <a href="tel:+13103081598" class="boton boton--amarillo">Llamar: 310-308-1598</a>
+        <a href="contacto.html#propuesta" class="boton boton--borde">Solicitar una propuesta</a>
+      </div>
+    </div>
   </header>
 
   <main>
@@ -75,15 +95,7 @@
           <p class="subtitulo-oro">¿Quiénes somos?</p>
           <p class="destacado">Un modelo único y responsable para la construcción, la tecnología y las operaciones.</p>
           <p>Alta Cali Group LLC (ACG) es una empresa con sede en Los Ángeles enfocada en el liderazgo, la estrategia, el crecimiento y la ejecución disciplinada de proyectos.</p>
-          <p>ACG integra el acceso a la contratación general, los servicios de infraestructura tecnológica, la administración de propiedades y la coordinación de servicios de campo para apoyar a:</p>
-          <ul class="chips">
-            <li>Agencias públicas</li>
-            <li>Propietarios de inmuebles</li>
-            <li>Escuelas</li>
-            <li>Iglesias</li>
-            <li>Pequeñas empresas</li>
-            <li>Organizaciones comunitarias</li>
-          </ul>
+          <p>Integramos contratación general, tecnología, administración de propiedades y servicios de campo para agencias públicas, escuelas, iglesias, propietarios y empresas.</p>
         </div>
         <div class="flujo-caja aparecer">
           <h3>Nuestro modelo, del concepto al soporte</h3>
@@ -173,14 +185,6 @@
             <h2>Diseñado para la forma en que <span class="dorado">compran las agencias públicas</span></h2>
             <p>En el sector público, ACG pone el foco en la capacidad de respuesta, la documentación completa, la comunicación responsable, la seguridad, el control de plazos y paquetes de cierre claros.</p>
             <p>Podemos participar como contratista principal, como subcontratista o en equipo, según los requisitos de licencia, oficio, fianza y alcance de cada proyecto.</p>
-            <ul class="chips">
-              <li>Capacidad de respuesta</li>
-              <li>Documentación completa</li>
-              <li>Comunicación responsable</li>
-              <li>Seguridad</li>
-              <li>Control de plazos</li>
-              <li>Cierres claros</li>
-            </ul>
           </div>
           <aside class="panel panel--amarillo aparecer">
             <span class="panel__etiqueta">Lo que preparamos</span>

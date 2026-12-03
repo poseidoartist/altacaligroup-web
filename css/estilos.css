@@ -890,3 +890,186 @@ p { margin: 0 0 1em; }
 @media (prefers-reduced-motion: reduce) {
   .flecha-indica, .boton-llamar__icono svg { animation: none; }
 }
+
+/* ============================================================
+   BARRA DE NAVEGACIÓN ESTÁNDAR (una fila, fija arriba)
+   Usada por la versión en español. La versión en inglés sigue
+   con el encabezado anterior (.encabezado) hasta pasarle los cambios.
+   ============================================================ */
+.barra {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  background: rgba(10, 10, 11, .88);
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+}
+.barra::after {
+  content: "";
+  position: absolute; left: 0; right: 0; bottom: 0;
+  height: 2px;
+  background: var(--oro-degradado);
+}
+.barra__fila {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 1.5rem;
+  height: 84px;
+}
+.barra__logo { width: 62px; filter: drop-shadow(0 4px 14px rgb(var(--amarillo-rgb) / .3)); transition: transform .3s ease; }
+.barra__logo:hover { transform: scale(1.06) rotate(-2deg); }
+.barra__enlaces {
+  display: flex;
+  align-items: center;
+  gap: 1.6rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.barra__enlaces a {
+  position: relative;
+  display: inline-block;
+  padding: .35rem 0;
+  font-size: .76rem;
+  font-weight: 700;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--gris-texto);
+  transition: color .2s;
+}
+.barra__enlaces a::after {
+  content: "";
+  position: absolute; left: 50%; bottom: 0;
+  width: 0; height: 2px;
+  background: var(--oro-degradado);
+  transition: width .25s ease, left .25s ease;
+}
+.barra__enlaces a:hover, .barra__enlaces a[aria-current="page"] { color: var(--amarillo); }
+.barra__enlaces a:hover::after, .barra__enlaces a[aria-current="page"]::after { width: 100%; left: 0; }
+.barra__izq { justify-self: start; }
+.barra__der { justify-self: end; display: flex; align-items: center; gap: 1.6rem; }
+
+/* Botón de llamar compacto */
+.barra__llamar { display: flex; align-items: center; gap: .5rem; }
+.barra__llamar .flecha-indica { font-size: 1.2rem; }
+.barra__llamar .boton-llamar { padding: .35rem 1.1rem .35rem .4rem; gap: .6rem; }
+.barra__llamar .boton-llamar__icono { width: 34px; height: 34px; }
+.barra__llamar .boton-llamar__icono svg { width: 16px; height: 16px; }
+.barra__llamar .boton-llamar small { font-size: .58rem; white-space: nowrap; }
+.barra__llamar .boton-llamar strong { font-size: .98rem; }
+
+/* Botón de menú (☰) y menú desplegable: solo celular/tablet */
+.barra__hamburguesa {
+  display: none;
+  justify-self: start;
+  width: 44px; height: 44px;
+  padding: 0;
+  border: 1px solid var(--gris);
+  border-radius: 10px;
+  background: transparent;
+  cursor: pointer;
+  position: relative;
+}
+.barra__hamburguesa span {
+  position: absolute; left: 11px;
+  width: 20px; height: 2px;
+  border-radius: 2px;
+  background: var(--amarillo);
+  transition: transform .25s ease, opacity .2s;
+}
+.barra__hamburguesa span:nth-child(1) { top: 14px; }
+.barra__hamburguesa span:nth-child(2) { top: 20px; }
+.barra__hamburguesa span:nth-child(3) { top: 26px; }
+.barra.abierta .barra__hamburguesa span:nth-child(1) { transform: translateY(6px) rotate(45deg); }
+.barra.abierta .barra__hamburguesa span:nth-child(2) { opacity: 0; }
+.barra.abierta .barra__hamburguesa span:nth-child(3) { transform: translateY(-6px) rotate(-45deg); }
+
+.barra__llamar-icono {
+  display: none;
+  justify-self: end;
+  width: 44px; height: 44px;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--oro-degradado);
+  color: var(--negro);
+}
+.barra__llamar-icono svg { width: 19px; height: 19px; }
+
+.menu-movil {
+  display: none;
+  border-top: 1px solid var(--gris);
+  background: var(--negro);
+  padding: 1rem 0 1.6rem;
+}
+.barra.abierta .menu-movil { display: block; }
+.menu-movil ul { list-style: none; margin: 0 0 1.2rem; padding: 0; }
+.menu-movil li a {
+  display: block;
+  padding: .95rem 0;
+  border-bottom: 1px solid var(--gris);
+  font-size: .9rem;
+  font-weight: 700;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--blanco);
+}
+.menu-movil li a[aria-current="page"] { color: var(--amarillo); }
+.menu-movil .boton { width: 100%; justify-content: center; margin-top: .7rem; }
+
+/* Las secciones no quedan tapadas por la barra fija al saltar desde el menú */
+[id] { scroll-margin-top: 96px; }
+
+@media (max-width: 1100px) {
+  .barra__fila { grid-template-columns: auto 1fr auto; height: 72px; }
+  .barra__izq, .barra__der { display: none; }
+  .barra__hamburguesa { display: block; }
+  .barra__llamar-icono { display: grid; }
+  .barra__logo { width: 54px; justify-self: center; }
+  [id] { scroll-margin-top: 84px; }
+}
+
+/* ============================================================
+   ESTILO MINIMALISTA: dorado plano (sin degradados ni brillos)
+   Los fondos de las secciones se mantienen.
+   ============================================================ */
+:root {
+  /* Todo lo que usaba el degradado metálico ahora es un dorado plano */
+  --oro-degradado: linear-gradient(var(--amarillo), var(--amarillo));
+  --amarillo-hover: #e8bb6e;
+}
+
+/* Textos dorados: color plano, sin animación */
+.dorado {
+  background: none;
+  -webkit-background-clip: border-box;
+  background-clip: border-box;
+  color: var(--amarillo) !important;
+  animation: none;
+}
+
+/* Botones minimalistas */
+.boton {
+  border-radius: 8px;
+  padding: .9rem 1.6rem;
+  letter-spacing: .08em;
+  transition: background-color .2s, color .2s, border-color .2s;
+}
+.boton:hover { transform: none; box-shadow: none; }
+.boton--amarillo { background: var(--amarillo); border-color: var(--amarillo); }
+.boton--amarillo:hover { background: var(--amarillo-hover); border-color: var(--amarillo-hover); }
+.boton--borde { background: transparent; border-color: var(--amarillo); }
+.boton--borde:hover { background: var(--amarillo); color: var(--negro); }
+.boton--negro:hover { background: var(--negro-3); }
+
+.boton-llamar { border-radius: 8px; box-shadow: none; background: var(--amarillo); }
+.boton-llamar:hover { transform: none; box-shadow: none; background: var(--amarillo-hover); }
+.boton-llamar__icono { border-radius: 6px; }
+.barra__llamar-icono, .llamar-flotante { background: var(--amarillo); }
+.llamar-flotante { box-shadow: 0 4px 14px rgba(0, 0, 0, .45); }
+
+/* Sin brillos ni resplandores */
+.logo-brillo::after { display: none; }
+.barra__logo, .encabezado__logo { filter: none; }
+.paso__num { box-shadow: none; }
+.flujo-caja__final { border-radius: 8px; }
