@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto | Alta Cali Group</title>
+  <meta name="description" content="Solicite una consulta o una propuesta a Alta Cali Group LLC. Los Ángeles, CA. Teléfono 310-308-1598.">
+  <link rel="icon" href="assets/logo-acg.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <div class="progreso" aria-hidden="true"></div>
+
+  <!-- ===== Encabezado: propuesta · logo · llamar ===== -->
+  <header class="encabezado">
+    <div class="encabezado__halo" aria-hidden="true"></div>
+    <a href="#propuesta" class="boton boton--borde encabezado__propuesta">Solicitar una propuesta</a>
+    <a href="index.html" class="encabezado__logo logo-brillo" aria-label="Alta Cali Group — Inicio">
+      <img src="assets/logo-acg.png" alt="Logo de Alta Cali Group" width="130" height="130">
+    </a>
+    <div class="encabezado__llamar">
+      <span class="flecha-indica" aria-hidden="true">➜</span>
+      <a href="tel:+13103081598" class="boton-llamar">
+        <span class="boton-llamar__icono"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg></span>
+        <span><small>¡Llámenos ahora!</small><strong>310-308-1598</strong></span>
+      </a>
+    </div>
+    <nav aria-label="Menú principal">
+      <ul class="menu">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="index.html#nosotros">Nosotros</a></li>
+        <li><a href="index.html#servicios">Servicios</a></li>
+        <li><a href="index.html#proceso">Proceso</a></li>
+        <li><a href="index.html#gobierno">Gobierno</a></li>
+        <li><a href="contacto.html" aria-current="page">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ===== Portada corta ===== -->
+    <section class="portada portada--chica">
+      <div class="particulas" aria-hidden="true"></div>
+      <div class="contenedor aparecer">
+        <span class="etiqueta">Trabajemos juntos</span>
+        <h1>Solicite una <span class="dorado">consulta</span></h1>
+        <p>Cuéntenos sobre su agencia, propiedad o proyecto. Nuestro equipo se pondrá en contacto con usted para hablar del alcance, el cronograma y los próximos pasos.</p>
+      </div>
+    </section>
+
+    <!-- ===== Trabajemos juntos: datos + formulario ===== -->
+    <section class="seccion" id="propuesta">
+      <div class="contenedor contacto">
+        <aside class="panel panel--amarillo aparecer">
+          <span class="panel__etiqueta">Estamos listos para ayudarle</span>
+          <h2>Hablemos de su proyecto</h2>
+          <p>Llámenos o déjenos sus datos y le responderemos a la brevedad.</p>
+
+          <a href="tel:+13103081598" class="dato">
+            <span class="dato__icono"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg></span>
+            <span><small>Teléfono</small><strong>310-308-1598</strong></span>
+          </a>
+          <div class="dato">
+            <span class="dato__icono"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></span>
+            <span><small>Dirección</small><strong>453 S Spring Street ST 400 PMB1047<br>Los Ángeles, CA 90013</strong></span>
+          </div>
+          <div class="dato">
+            <span class="dato__icono"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V8l7-5 7 5v13M9 21v-6h6v6"/></svg></span>
+            <span><small>Atendemos a</small><strong>Agencias públicas, escuelas, iglesias y propietarios comerciales</strong></span>
+          </div>
+        </aside>
+
+        <div class="panel aparecer">
+          <h2>Solicitar una propuesta</h2>
+          <p style="color: var(--gris-texto)">Complete el formulario y nuestro equipo le contactará.</p>
+          <form class="formulario" data-muestra>
+            <p class="aviso-muestra">Formulario de muestra: todavía no envía datos (se reemplazará por el formulario definitivo).</p>
+            <div class="campo campo--ancho">
+              <label for="p-nombre">Nombre completo</label>
+              <input id="p-nombre" type="text" placeholder="Escriba su nombre completo">
+            </div>
+            <div class="campo">
+              <label for="p-telefono">Teléfono *</label>
+              <input id="p-telefono" type="tel" placeholder="+1 (555) 000-0000">
+            </div>
+            <div class="campo">
+              <label for="p-correo">Correo *</label>
+              <input id="p-correo" type="email" placeholder="su@correo.com">
+            </div>
+            <label class="casilla campo--ancho">
+              <input type="checkbox">
+              <span>Al marcar esta casilla, acepto recibir mensajes de marketing y promociones, incluidas ofertas especiales, descuentos y novedades, de <strong>Alta Cali Group LLC</strong> al número de teléfono proporcionado. La frecuencia puede variar. Pueden aplicarse tarifas de mensajes y datos. Responda HELP para obtener ayuda o STOP para cancelar.</span>
+            </label>
+            <div class="campo--ancho">
+              <button type="submit" class="boton boton--amarillo">Enviar <span class="flecha">→</span></button>
+            </div>
+            <p class="mensaje-enviado" role="status">¡Listo! Esto es solo una muestra: no se envió nada.</p>
+            <p class="legales"><a href="#">Política de privacidad</a> | <a href="#">Términos del servicio</a></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Póngase en contacto ===== -->
+    <section class="seccion seccion--gris" id="contacto">
+      <div class="contenedor contacto contacto--invertido">
+        <div class="texto-contacto aparecer">
+          <div class="raya"></div>
+          <span class="etiqueta">Póngase en contacto</span>
+          <h2>Nos encantaría <span class="dorado">saber de usted</span></h2>
+          <p>Ya sea que tenga preguntas, quiera hablar sobre su próximo proyecto o necesite una consulta, nuestro equipo está listo para ayudarle. Comuníquese hoy y empecemos a construir algo increíble juntos.</p>
+          <p class="destacado">Contáctenos ahora: estamos aquí para brindarle el apoyo y la experiencia que necesita en cada paso del camino.</p>
+          <a href="tel:+13103081598" class="boton boton--borde">Llamar al 310-308-1598</a>
+        </div>
+
+        <div class="panel aparecer">
+          <h2>Escríbanos</h2>
+          <form class="formulario" data-muestra>
+            <p class="aviso-muestra">Formulario de muestra: todavía no envía datos.</p>
+            <div class="campo campo--ancho">
+              <label for="c-nombre">Nombre completo</label>
+              <input id="c-nombre" type="text" placeholder="Escriba su nombre completo">
+            </div>
+            <div class="campo">
+              <label for="c-telefono">Teléfono</label>
+              <input id="c-telefono" type="tel" placeholder="+1 (555) 000-0000">
+            </div>
+            <div class="campo">
+              <label for="c-correo">Correo *</label>
+              <input id="c-correo" type="email" placeholder="su@correo.com">
+            </div>
+            <div class="campo campo--ancho">
+              <label for="c-mensaje">Mensaje</label>
+              <textarea id="c-mensaje" placeholder="Cuéntenos en qué podemos ayudarle"></textarea>
+            </div>
+            <div class="campo--ancho">
+              <button type="submit" class="boton boton--amarillo">Enviar mensaje <span class="flecha">→</span></button>
+            </div>
+            <p class="mensaje-enviado" role="status">¡Listo! Esto es solo una muestra: no se envió nada.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Pie de página ===== -->
+  <footer class="pie">
+    <div class="contenedor">
+      <img class="pie__logo" src="assets/logo-acg.png" alt="Logo de Alta Cali Group" width="110" height="110" loading="lazy">
+      <p class="pie__copy">© Copyright Alta Cali Group <span data-anio>2026</span>. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <a href="tel:+13103081598" class="llamar-flotante" aria-label="Llamar al 310-308-1598">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+  </a>
+
+  <script src="js/efectos.js"></script>
+</body>
+</html>
